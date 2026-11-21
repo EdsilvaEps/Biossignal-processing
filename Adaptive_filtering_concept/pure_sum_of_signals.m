@@ -1,8 +1,6 @@
 % Load problem1.mat to have access to variables abd_sig1 and mhb
 load("assignment3/problem1.mat");
 
-% hint: you need to check the content of the problem1.mat locally to load it in the correct way!
-
 % The sampling rates are 1000 Hz
 FS = 1000;
 
